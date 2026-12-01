@@ -414,3 +414,12 @@ main { flex: 1; }
 .status-strip { background: var(--asphalt); color: var(--white); }
 .status-strip .wrap { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; padding-block: 0.75rem; }
 .status-strip a { color: var(--sun); font-weight: 700; }
+
+/* Trust pages */
+.legal ol { max-width: var(--measure); padding-left: 1.4rem; margin: 0 0 1em; }
+.legal ol li { margin-bottom: 0.6em; }
+.verdict-defs { display: grid; gap: 1rem; max-width: var(--measure); margin-bottom: 1rem; }
+.verdict-defs > div { border-top: 1px solid var(--line); padding-top: 0.9rem; }
+.verdict-defs p { margin-top: 0.6rem; }
+.footer-links { display: flex; gap: 1.1rem; flex-wrap: wrap; margin-top: 0.5rem; }
+.footer-links a { color: var(--white); }

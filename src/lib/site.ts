@@ -24,3 +24,7 @@ export const NEW_RELIC: {
   licenseKey: "NRBR-cddd069dc4810fc8a8b",
   beacon: "bam.nr-data.net",
 };
+
+// General contact address shown on /contact/ and /about/.
+// Forward it to your inbox with Cloudflare Email Routing (gta6claims.com > Email > Email Routing).
+export const CONTACT_EMAIL = "hello@gta6claims.com";

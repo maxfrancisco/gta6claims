@@ -40,7 +40,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <nav className="nav" aria-label="Main">
               <Link href="/claims/">Claims</Link>
               <Link href="/status/">Status</Link>
-              <Link href="/places/">Real places</Link>
               <Link href="/submit/">Submit a claim</Link>
             </nav>
           </div>
@@ -60,7 +59,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               connected to Rockstar Games or Take-Two Interactive. Game names and in-game images
               belong to their owners and appear here for comparison and commentary.
             </p>
-            <p>Real-world photos are our own unless credited. Spotted a mistake? <Link href="/submit/">Tell us</Link>. <Link href="/privacy/">Privacy</Link></p>
+            <p>Real-world photos are our own unless credited. Spotted a mistake? <Link href="/submit/">Tell us</Link>.</p>
+            <nav className="footer-links" aria-label="About this site">
+              <Link href="/about/">About</Link>
+              <Link href="/how-we-verify/">How we verify claims</Link>
+              <Link href="/contact/">Contact</Link>
+              <Link href="/privacy/">Privacy</Link>
+            </nav>
           </div>
         </footer>
       </body>

@@ -16,7 +16,7 @@ export default function Compare({ place, priority = false }: { place: Place; pri
           <img src={place.realImage} alt={`${place.real}, photographed in real life`} loading={priority ? "eager" : "lazy"} />
         ) : (
           <div className="placeholder real">
-            <div>{place.real}<small>Real photo coming this week</small></div>
+            <div>{place.real}<small>Real photo coming soon</small></div>
           </div>
         )}
       </div>
@@ -25,7 +25,7 @@ export default function Compare({ place, priority = false }: { place: Place; pri
           <img src={place.gameImage} alt={`${place.game} in GTA 6`} loading={priority ? "eager" : "lazy"} />
         ) : (
           <div className="placeholder game">
-            <div>{place.game}<small>In-game shot after November 19</small></div>
+            <div>{place.game}<small>In-game shot coming soon</small></div>
           </div>
         )}
       </div>

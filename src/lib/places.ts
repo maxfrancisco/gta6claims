@@ -255,6 +255,15 @@ export const PLACES: Place[] = [
   },
 ];
 
+/**
+ * A place page is "published" once it has at least our own real-world photo.
+ * Unpublished pages still build (so links keep working) but are kept out of
+ * search, the sitemap and the navigation until a photo is added.
+ */
+export function isPublished(p: Place): boolean {
+  return Boolean(p.realImage);
+}
+
 export function placeBySlug(slug: string) {
   return PLACES.find((p) => p.slug === slug);
 }

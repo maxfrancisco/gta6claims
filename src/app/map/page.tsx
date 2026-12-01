@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Map of real GTA 6 locations in Florida",
   description: "Every real-world place behind GTA 6's Leonida on one map, from Miami Beach to the Keys.",
   alternates: { canonical: "/map/" },
+  robots: { index: false, follow: true },
 };
 
 export default function MapPage() {

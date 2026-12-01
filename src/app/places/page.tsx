@@ -6,6 +6,8 @@ export const metadata: Metadata = {
   title: "Every GTA 6 location and its real-world counterpart",
   description: "The full list of Leonida places matched to real Florida locations, region by region.",
   alternates: { canonical: "/places/" },
+  // Most comparisons are still waiting on photos; index this list once they're done.
+  robots: { index: false, follow: true },
 };
 
 export default function PlacesIndex() {

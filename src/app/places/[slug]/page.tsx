@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Compare from "@/components/Compare";
 import PlacesMap from "@/components/PlacesMap";
-import { PLACES, placeBySlug } from "@/lib/places";
+import { PLACES, isPublished, placeBySlug } from "@/lib/places";
 
 export const dynamicParams = false;
 
@@ -20,6 +20,8 @@ export async function generateMetadata({ params }: PageProps<"/places/[slug]">):
     description: `Side-by-side: ${p.game} in Leonida next to the real ${p.real} (${p.where}). ${p.blurb}`,
     alternates: { canonical: `/places/${p.slug}/` },
     openGraph: p.realImage ? { images: [p.realImage] } : undefined,
+    // Keep unfinished comparisons out of search until they have our own photo.
+    robots: isPublished(p) ? undefined : { index: false, follow: true },
   };
 }
 

@@ -6,7 +6,7 @@ import VerdictStamp from "@/components/VerdictStamp";
 import VoteBox from "@/components/VoteBox";
 import { CLAIM_CONTENT } from "@/lib/claim-content";
 import { CLAIMS, VERDICT_BLURB, VERDICT_LABEL, claimBySlug } from "@/lib/claims";
-import { placeBySlug } from "@/lib/places";
+import { isPublished, placeBySlug } from "@/lib/places";
 import { SITE_URL } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -38,7 +38,8 @@ export default async function ClaimPage({ params }: PageProps<"/claims/[slug]">)
 
   const content = CLAIM_CONTENT[c.slug];
   if (!content) throw new Error(`Missing CLAIM_CONTENT for ${c.slug}`);
-  const place = c.placeSlug ? placeBySlug(c.placeSlug) : undefined;
+  const linked = c.placeSlug ? placeBySlug(c.placeSlug) : undefined;
+  const place = linked && isPublished(linked) ? linked : undefined;
   const related = CLAIMS.filter((o) => o.category === c.category && o.slug !== c.slug).slice(0, 4);
   const url = `${SITE_URL}/claims/${c.slug}/`;
 
