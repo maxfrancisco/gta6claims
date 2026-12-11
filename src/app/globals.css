@@ -423,3 +423,11 @@ main { flex: 1; }
 .verdict-defs p { margin-top: 0.6rem; }
 .footer-links { display: flex; gap: 1.1rem; flex-wrap: wrap; margin-top: 0.5rem; }
 .footer-links a { color: var(--white); }
+
+/* Board: sort menu sits next to the topic menu; date on each card */
+.cat-select-topic { margin-left: 0; }
+@media (max-width: 640px) { .cat-select, .cat-select-topic { flex: 1 1 calc(50% - 0.25rem); } }
+.claim-cat { width: 100%; }
+.claim-date { margin-left: auto; font-weight: 500; white-space: nowrap; }
+.claim-cat { flex-wrap: wrap; row-gap: 0.25rem; }
+.claim-cat > :first-child, .claim-cat { white-space: nowrap; }

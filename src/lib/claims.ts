@@ -1086,3 +1086,20 @@ export function countByVerdict(): Record<Verdict, number> {
 export function categorySlug(c: Category): string {
   return c.toLowerCase().replace(/\s+/g, "-");
 }
+
+const ORDER = new Map(CLAIMS.map((c, i) => [c.slug, i]));
+
+/** Newest first: most recently checked, then most recently added. */
+export function sortByLatest<T extends Claim>(list: T[]): T[] {
+  return [...list].sort(
+    (a, b) => b.updated.localeCompare(a.updated) || (ORDER.get(b.slug) ?? 0) - (ORDER.get(a.slug) ?? 0)
+  );
+}
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/** "Dec 11" from "2026-12-11". Timezone-free, so server and browser render the same text. */
+export function shortDate(iso: string): string {
+  const [, m, d] = iso.split("-").map(Number);
+  return `${MONTHS[m - 1]} ${d}`;
+}

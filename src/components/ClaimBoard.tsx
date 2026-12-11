@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import VerdictStamp from "@/components/VerdictStamp";
-import { CATEGORIES, VERDICT_LABEL, type Category, type Claim, type Verdict } from "@/lib/claims";
+import { CATEGORIES, VERDICT_LABEL, shortDate, sortByLatest, type Category, type Claim, type Verdict } from "@/lib/claims";
 
 const VERDICTS: Verdict[] = ["CONFIRMED", "BUSTED", "UNVERIFIED"];
 
@@ -11,13 +11,17 @@ const VERDICTS: Verdict[] = ["CONFIRMED", "BUSTED", "UNVERIFIED"];
 export default function ClaimBoard({ claims }: { claims: Claim[] }) {
   const [verdict, setVerdict] = useState<Verdict | "ALL">("ALL");
   const [category, setCategory] = useState<Category | "ALL">("ALL");
+  const [sort, setSort] = useState<"LATEST" | "TRENDING">("LATEST");
 
   const shown = useMemo(
-    () =>
-      claims
-        .filter((c) => (verdict === "ALL" || c.verdict === verdict) && (category === "ALL" || c.category === category))
-        .sort((a, b) => Number(!!b.trending) - Number(!!a.trending)),
-    [claims, verdict, category]
+    () => {
+      // Newest first by default; "Trending" lifts trending claims to the top, newest first within each group.
+      const latest = sortByLatest(
+        claims.filter((c) => (verdict === "ALL" || c.verdict === verdict) && (category === "ALL" || c.category === category))
+      );
+      return sort === "TRENDING" ? [...latest].sort((a, b) => Number(!!b.trending) - Number(!!a.trending)) : latest;
+    },
+    [claims, verdict, category, sort]
   );
 
   const count = (v: Verdict) => claims.filter((c) => c.verdict === v).length;
@@ -40,6 +44,13 @@ export default function ClaimBoard({ claims }: { claims: Claim[] }) {
           </button>
         ))}
         <label className="cat-select">
+          <span className="hp">Sort by</span>
+          <select value={sort} onChange={(e) => setSort(e.target.value as "LATEST" | "TRENDING")}>
+            <option value="LATEST">Latest first</option>
+            <option value="TRENDING">Trending first</option>
+          </select>
+        </label>
+        <label className="cat-select cat-select-topic">
           <span className="hp">Category</span>
           <select value={category} onChange={(e) => setCategory(e.target.value as Category | "ALL")}>
             <option value="ALL">All topics</option>
@@ -59,8 +70,9 @@ export default function ClaimBoard({ claims }: { claims: Claim[] }) {
           <li key={c.slug}>
             <Link href={`/claims/${c.slug}/`} className={`claim-card claim-card-${c.verdict.toLowerCase()}`}>
               <span className="claim-cat">
-                {c.category}
+                <span>{c.category}</span>
                 {c.trending && <span className="hot">Trending</span>}
+                <span className="claim-date">Updated {shortDate(c.updated)}</span>
               </span>
               <span className="claim-text">{c.short}</span>
               <VerdictStamp verdict={c.verdict} size="sm" />
