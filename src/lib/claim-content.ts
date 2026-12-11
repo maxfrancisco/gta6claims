@@ -64,7 +64,7 @@ export const CLAIM_CONTENT: Record<string, ClaimContent> = {
     body: [
       "No. GTA 6 launched only on PS5 and Xbox Series X|S. Industry reports point to a PC release in early 2027, but Rockstar hasn't announced a PC version or given one a date. Take-Two has said that any PC news will come from Rockstar.",
       "A PC version is very likely eventually. Rockstar has brought every recent GTA and Red Dead game to PC, but always later. GTA 5 arrived on PC about a year and a half after its console release, and Red Dead Redemption 2 about a year after.",
-      "Some reports point to 2027 for a PC release, but those come from anonymous sources, not from Rockstar.",
+      "The strongest report so far comes from GamesBeat, citing four industry sources, that Rockstar plans a PC release in the first three months of 2027. Take-Two's December takedown notices against fan projects also referred to its own future PC release. Neither is an official announcement, and The Game Awards on December 10 brought no PC news.",
     ],
     faq: [
       { q: "When will GTA 6 come out on PC?", a: "Rockstar hasn't said. Based on its past games, expect a gap of a year or more after the console launch." },
@@ -147,7 +147,7 @@ export const CLAIM_CONTENT: Record<string, ClaimContent> = {
     question: "When does GTA 6 Online come out?",
     body: [
       "There's no date. GTA 6 launched on November 19 as a single-player game, and Rockstar still hasn't announced an online mode, a release window or which platforms it will be on.",
-      "Reports point to 2027. Twitch's CEO hinted multiplayer would come next year, and Bloomberg reporting has suggested roughly a year after the main game. None of that comes from Rockstar.",
+      "Reports point to 2027. Bloomberg reported in October that the online component is expected next year, and Twitch's CEO hinted at the same. A viral December 3 date turned out to be a fan rumor: what Rockstar actually posted that day was a holiday event for the old GTA Online.",
       "The existing GTA Online, built on GTA 5, keeps running. Take-Two said Rockstar will keep supporting it with new content and events.",
     ],
     faq: [
@@ -308,6 +308,7 @@ export const CLAIM_CONTENT: Record<string, ClaimContent> = {
       "Reviews went live on the morning of Wednesday, November 18, the day before launch, just as Insider Gaming had reported. More than 150 critics published at once.",
       "They're close to unanimous. GTA 6 scored 99 on Metacritic, tying The Legend of Zelda: Ocarina of Time for the highest score in the site's history and topping GTA 4's 98, with no mixed or negative reviews. OpenCritic shows a similar score.",
       "The main criticism is performance. There's no 60 fps mode, and several reviewers noted dips below 30 fps in heavy scenes, especially on the base PS5 and Xbox Series S.",
+      "The praise carried into awards season. On December 10, GTA 6 won Game of the Year at The Game Awards, plus seven more awards, giving it a record 10 career Game Awards.",
     ],
     faq: [
       { q: "What is GTA 6's Metacritic score?", a: "99, from more than 140 critics, as of launch week." },
@@ -320,6 +321,7 @@ export const CLAIM_CONTENT: Record<string, ClaimContent> = {
       "A lot more than $1 billion. Take-Two announced on November 20 that GTA 6 sold 32.5 million copies before launch, a record across all platforms, and $3.79 billion in retail sales on its first day.",
       "Take-Two calls it the biggest launch in entertainment history, bigger than any movie's opening. For comparison, GTA 5 made about $800 million on its first day in 2013 and passed $1 billion in three days.",
       "These are retail sales figures from Take-Two, not the company's own revenue, and it's unclear exactly how pre-orders are counted in the day-one total.",
+      "Take-Two hasn't published a running total since. Analytics firm Alinea estimated nearly 45 million copies sold by the end of launch weekend, but that's an outside estimate, not a company figure.",
     ],
     faq: [
       { q: "How many copies has GTA 6 sold?", a: "32.5 million before launch, according to Take-Two. A running total hasn't been published yet." },
@@ -332,6 +334,7 @@ export const CLAIM_CONTENT: Record<string, ClaimContent> = {
       "Manni L. Perez. The game's credits confirm what fans had suspected for more than two years: Perez plays Lucia Caminos. She'd been the name most linked to the role since the trailers, based on her look and voice.",
       "Jason Duval is played by Dylan Rourke, whose name wasn't public until launch. Other credited cast include Bobby Moynihan as Cal and Stephen Root as Brian Heder.",
       "You can see the full credits in the game's settings menu.",
+      "On December 10, Perez won Best Performance at The Game Awards 2026 for playing Lucia, one of eight awards GTA 6 took that night, including Game of the Year.",
     ],
     faq: [
       { q: "Who plays Jason in GTA 6?", a: "Dylan Rourke, according to the game's credits." },
@@ -715,11 +718,83 @@ export const CLAIM_CONTENT: Record<string, ClaimContent> = {
     body: [
       "It was, in effect. A launch bug stopped autosaves from working properly for some players, so when the game crashed, they lost everything since their last manual save, sometimes hours.",
       "Rockstar's November 23 update, 1.002.002, fixed the autosave bug along with several crash causes. Rockstar hasn't explained what caused the problem or offered a way to recover progress lost before the fix.",
-      "Make sure your game is updated. Saving manually before long missions is still a good habit.",
+      "The fix wasn't complete. Rockstar's December 8 update, 1.003.001, lists autosave as \"improved\" again, so keep the game updated and keep saving manually before long missions until it's clearly solved.",
     ],
     faq: [
       { q: "Is the GTA 6 autosave bug fixed?", a: "Yes, in update 1.002.002, released November 23." },
       { q: "Can you recover lost GTA 6 progress?", a: "There's no official way. Progress lost before the fix is gone." },
+    ],
+  },
+  "gta-6-won-game-of-the-year": {
+    question: "Did GTA 6 win Game of the Year?",
+    body: [
+      "Yes. GTA 6 won Game of the Year at The Game Awards 2026 on December 10 in Los Angeles. Rockstar North's Rob Nelson accepted the award.",
+      "It won eight awards on the night: Game of the Year, Game Direction, Narrative, Score and Music, Audio Design, Action/Adventure Game, the fan-voted Players' Voice, and Best Performance for Manni L. Perez as Lucia. Add the two Most Anticipated Game awards it won in earlier years, and GTA 6 now holds a record 10 career Game Awards.",
+      "The only category it was nominated in and lost was Best Art Direction, which went to The Legend of Zelda: Ocarina of Time Remake.",
+    ],
+    faq: [
+      { q: "How many Game Awards did GTA 6 win?", a: "Eight at the 2026 show, and 10 in total including two earlier Most Anticipated Game wins." },
+      { q: "Who won Best Performance at The Game Awards 2026?", a: "Manni L. Perez, for playing Lucia in GTA 6." },
+    ],
+  },
+  "pc-revealed-at-the-game-awards": {
+    question: "Was GTA 6 PC announced at The Game Awards?",
+    body: [
+      "No. The Game Awards on December 10 brought a Game of the Year win for GTA 6 but no PC announcement.",
+      "The rumor took off after Rockstar test apps appeared on SteamDB, the database that tracks Steam listings. Dexerto found that those listings point back to GTA 5, and some even used GTA 4 artwork from 2012.",
+      "A PC version is still expected. GamesBeat reports it's planned for early 2027, but Rockstar hasn't said a word officially.",
+    ],
+    faq: [
+      { q: "When is GTA 6 coming to PC?", a: "Rockstar hasn't announced a date. GamesBeat reports early 2027." },
+      { q: "Is GTA 6 on Steam?", a: "No. The SteamDB listings behind the rumor were for GTA 5." },
+    ],
+  },
+  "gta-6-online-december-3": {
+    question: "Did GTA 6 Online come out on December 3?",
+    body: [
+      "No. December 3 came and went with no GTA 6 online mode, beta or test. Rockstar never announced that date.",
+      "It started as fan math. GTA Online arrived about two weeks after GTA 5 in 2013, so TikTok and YouTube posts projected a similar gap for GTA 6. What Rockstar actually posted that day was a holiday event for the existing GTA Online, built on GTA 5.",
+      "Bloomberg has reported that GTA 6's online component is expected in 2027. We'll update our main GTA 6 Online claim the moment Rockstar announces anything.",
+    ],
+    faq: [
+      { q: "When does GTA 6 Online come out?", a: "No date yet. Reports point to 2027." },
+      { q: "Is there a GTA 6 Online beta?", a: "Not yet. Rockstar hasn't opened a beta or test." },
+    ],
+  },
+  "no-shooting-in-gay-nightclubs": {
+    question: "Can you shoot inside nightclubs in GTA 6?",
+    body: [
+      "No, but not for the reason the viral posts claim. Weapons are disabled inside all of GTA 6's nightclubs, the same rule GTA 5 used for its clubs and many interiors.",
+      "The claim that the game singles out gay clubs doesn't hold up. PC Gamer checked and found no club in the game presented as a gay or LGBTQ venue, and the gun restriction applies everywhere.",
+      "So the clip behind the claim is real, but the framing is misleading.",
+    ],
+    faq: [
+      { q: "Why can't you use guns in some GTA 6 interiors?", a: "Like GTA 5, the game disables weapons in certain interiors, including its nightclubs." },
+      { q: "Who fact-checked this claim?", a: "PC Gamer tested it in the released game." },
+    ],
+  },
+  "planes-bounce-off-buildings": {
+    question: "Can you crash planes into buildings in GTA 6?",
+    body: [
+      "Yes, with default settings. Planes crash into buildings like any other vehicle.",
+      "The viral clips of planes bouncing off skyscrapers come from players who turned on a setting that reduces vehicle damage. With that setting on, collisions are much more forgiving for every vehicle, planes included.",
+      "PC Gamer tested both settings in the released game.",
+    ],
+    faq: [
+      { q: "Why does my plane bounce off buildings in GTA 6?", a: "You likely have the reduced vehicle damage setting turned on." },
+      { q: "Can you fly planes in GTA 6?", a: "Yes. Planes and helicopters are in the game." },
+    ],
+  },
+  "ufo-in-gta-6": {
+    question: "Where is the UFO in GTA 6?",
+    body: [
+      "On a dirt road east of Port Gellhorn, near the Starlet Motel in Kelly County. Go late at night, after 2 a.m. in-game, and on your own. Look for a car stopped on the roadside with its doors open.",
+      "If the event triggers, you'll see a beam of light lifting someone off the ground. Walking toward the light makes the UFO drop the person and fly away. Guides warn that going back to the car can get you abducted instead.",
+      "Seeing the encounter unlocks a trophy or achievement called The Truth Is Out There. The spawn is random, so it can take a few nights.",
+    ],
+    faq: [
+      { q: "How do you get The Truth Is Out There trophy in GTA 6?", a: "Witness the UFO encounter east of Port Gellhorn late at night." },
+      { q: "Are there aliens in GTA 6?", a: "There's a UFO abduction event. Players are still digging for more." },
     ],
   },
   // ---------------- Easter eggs ----------------

@@ -13,10 +13,10 @@ export const STATUS: {
   updated: string;
 } = {
   level: "ISSUES",
-  headline: "Update 1.002.002 fixed crashes and broken autosaves. A few issues remain.",
+  headline: "Update 1.003.001 fixes three stuck story missions. Keep saving manually.",
   detail:
-    "Rockstar's first post-launch update, released November 23, fixed several crashes, the autosave bug behind lost progress, stuck weather and missing story calls. Still open: boxed copies with bad codes, the disappearing stash bag, and weak performance on Xbox Series S.",
-  updated: "2026-11-26T12:00:00-05:00",
+    "Rockstar has released two more updates: 1.003.000 on November 30 with more than 100 fixes, and 1.003.001 on December 8, which unblocks three story missions and improves autosave again. Still open: some weather effects not triggering, the disappearing stash bag, boxed copies with bad codes, and weak performance on Xbox Series S.",
+  updated: "2026-12-11T12:00:00-05:00",
 };
 
 export const STATUS_LABEL: Record<StatusLevel, string> = {
@@ -40,6 +40,10 @@ export const TIMELINE: { date: string; dateLabel?: string; label: string; detail
   { date: "2026-11-19", label: "Launch", detail: "Unlocked at midnight local time on PS5 and Xbox Series X|S. PS5 players needed a new system update first.", done: true },
   { date: "2026-11-20", label: "Day-one sales announced", detail: "Take-Two: $3.79 billion in day-one retail sales and 32.5 million copies sold before launch.", done: true },
   { date: "2026-11-23", label: "Update 1.002.002", detail: "First post-launch update, with patch notes: crash, autosave, weather and story fixes.", done: true },
+  { date: "2026-11-30", label: "Update 1.003.000", detail: "More than 100 fixes, including story blockers, crashes and weather.", done: true },
+  { date: "2026-12-08", label: "Update 1.003.001", detail: "Three stuck story missions unblocked; autosave improved again.", done: true },
+  { date: "2026-12-10", label: "Game of the Year", detail: "GTA 6 won Game of the Year and seven more awards at The Game Awards. No PC announcement.", done: true },
+  { date: "2027-03-31", dateLabel: "Early 2027 (reported)", label: "PC version", detail: "GamesBeat reports a PC release in the first three months of 2027. Rockstar hasn't announced it.", done: false },
   { date: "2027-01-01", dateLabel: "2027 (reported)", label: "GTA 6 Online", detail: "No date from Rockstar. Reports point to sometime in 2027.", done: false },
 ];
 
@@ -53,6 +57,44 @@ export type Patch = {
 };
 
 export const PATCHES: Patch[] = [
+  {
+    version: "1.003.001",
+    date: "2026-12-08",
+    sizes: [
+      { platform: "PS5", size: "about 600 MB" },
+      { platform: "Xbox Series X|S", size: "about 1.77 GB" },
+    ],
+    summary: "Fixes three story missions that could block progress, plus autosave and graphics fixes. On Xbox it's listed as 1.0.3.1.",
+    notes: [
+      "Fixed Fully Catered appearing twice in the mission list and crashing when completed.",
+      "Fixed Power Play blocking photos and the whiteboard.",
+      "Fixed a progression blocker in The Cartel Heist.",
+      "Autosave improved again, after the November 23 fix didn't fully solve it. Keep saving manually.",
+      "Fixed a heat haze graphics issue and models that appeared merged or invisible.",
+      "Some outfit and weather bugs players reported aren't listed as fixed.",
+    ],
+    sources: [
+      { label: "Game Rant", url: "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/" },
+      { label: "Gfinity", url: "https://www.gfinityesports.com/article/gta-6-title-update-1003001-provides-crucial-mission-and-autosave-fixes" },
+      { label: "Tech Times", url: "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-weather-bugs-go-unlisted.htm" },
+    ],
+  },
+  {
+    version: "1.003.000",
+    date: "2026-11-30",
+    sizes: [{ platform: "PS5 and Xbox", size: "Not published" }],
+    summary: "The biggest update so far, with more than 100 fixes across ten categories.",
+    notes: [
+      "Fixed story progression blockers and several crashes.",
+      "Fixed weather, GPS, character animation and vehicle bugs.",
+      "Fixed the frame rate after resuming the game on Xbox.",
+      "Some players still report weather effects failing to trigger.",
+    ],
+    sources: [
+      { label: "Windows Report", url: "https://windowsreport.com/gta-6-update-1-003-is-out-now-with-major-mission-fixes-and-over-100-bug-fixes/" },
+      { label: "OpenCritic", url: "https://opencritic.com/news/40570/grand-theft-auto-vi-version-1-003-000-is-now-available-with-story-fixes-xbox-frame-rate-on-resume-and-more" },
+    ],
+  },
   {
     version: "1.002.002",
     date: "2026-11-23",
@@ -125,15 +167,27 @@ export const ISSUES: Issue[] = [
     id: "crash-lost-progress",
     title: "Crashes that lose hours of progress",
     platforms: "PS5, Xbox",
-    state: "FIXED",
+    state: "WORKAROUND",
     detail:
-      "A launch bug broke autosaves, so crashes could wipe hours of progress. Update 1.002.002 on November 23 fixed the autosave bug and several crash causes. Progress lost before the fix can't be recovered.",
-    fix: "Install update 1.002.002. If crashes continue after updating, report them to Rockstar Support.",
+      "A launch bug broke autosaves, so crashes could wipe hours of progress. Update 1.002.002 fixed it partly on November 23, and 1.003.001 improved autosave again on December 8. Progress lost before the fixes can't be recovered.",
+    fix: "Install update 1.003.001 and keep saving manually before long missions until autosave is clearly solved.",
     sources: [
       { label: "Happy Gamer: Day 3 live updates", url: "https://happygamer.com/gta-6-day-3-live-updates-177471/" },
-      { label: "Android Headlines: Update fixes autosave and crashing", url: "https://www.androidheadlines.com/2026/11/gta-6-update-brings-in-fixes-for-autosave-crashing-and-more.html" },
+      { label: "Gfinity: Update 1.003.001 autosave fixes", url: "https://www.gfinityesports.com/article/gta-6-title-update-1003001-provides-crucial-mission-and-autosave-fixes" },
     ],
-    updated: "2026-11-26",
+    updated: "2026-12-11",
+  },
+  {
+    id: "weather-not-triggering",
+    title: "Some weather effects don't trigger",
+    platforms: "PS5, Xbox",
+    state: "NOT_FIXED",
+    detail:
+      "Updates 1.002.002 and 1.003.000 fixed weather that got stuck and the story problems it caused, but players still report some weather effects failing to appear. The December 8 update doesn't list a weather fix.",
+    sources: [
+      { label: "Tech Times", url: "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-weather-bugs-go-unlisted.htm" },
+    ],
+    updated: "2026-12-11",
   },
   {
     id: "stash-bag",

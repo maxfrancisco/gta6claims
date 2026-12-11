@@ -54,6 +54,7 @@ const N = "2026-11-13";
 const L = "2026-11-15";
 const P = "2026-11-21";
 const Q = "2026-11-26";
+const R = "2026-12-11";
 
 export const CLAIMS: Claim[] = [
   // ---------- Release ----------
@@ -115,13 +116,13 @@ export const CLAIMS: Claim[] = [
     short: "GTA 6 launches on PC on day one",
     category: "Release",
     verdict: "BUSTED",
-    verdictText:
-      "GTA 6 launched only on PS5 and Xbox Series X|S. Industry reports point to a PC release in early 2027, but Rockstar hasn't announced one.",
+    verdictText: "GTA 6 is still only on PS5 and Xbox Series X|S. GamesBeat reports a PC release planned for early 2027, and Take-Two's own takedown notices hint at one, but Rockstar hasn't announced it.",
     sources: [
-      { label: "IBTimes: Release date, price and platforms", url: "https://www.ibtimes.co.uk/gta-6-release-date-price-storage-console-launch-1831921" },
+      { label: "GamesBeat: GTA VI's PC release is slated for Q1 2027", url: "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/" },
+      { label: "Notebookcheck: Take-Two's takedown notices hint at a PC version", url: "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html" },
       { label: "TweakTown: PC news will come from Rockstar, says Take-Two", url: "https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html" },
     ],
-    updated: P,
+    updated: R,
     trending: true,
   },
   {
@@ -213,13 +214,12 @@ export const CLAIMS: Claim[] = [
     short: "New GTA Online launches on day one",
     category: "Release",
     verdict: "BUSTED",
-    verdictText: "GTA 6 launched on November 19 as a single-player game with no online mode. Rockstar still hasn't announced one, and reports point to 2027.",
+    verdictText: "GTA 6 launched as a single-player game, and there's still no online mode as of December. The viral December 3 date was a fan rumor. Reports point to 2027.",
     sources: [
+      { label: "Vice: How long will GTA 6 Online take to come out?", url: "https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/" },
       { label: "PC Gamer: When might GTA 6's multiplayer launch?", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online-multiplayer/" },
-      { label: "Vice: GTA 6 PC and Online release dates explained", url: "https://www.vice.com/en/article/gta-6-pc-online-release-date/" },
-      { label: "MP1st: GTA 6 marketed as single-player", url: "https://mp1st.com/news/rockstar-wont-talk-about-gta-6-online-game-marketed-as-single-player-experience" },
     ],
-    updated: P,
+    updated: R,
     trending: true,
   },
   {
@@ -650,13 +650,13 @@ export const CLAIMS: Claim[] = [
     short: "GTA 6 reviews drop November 18",
     category: "Release",
     verdict: "CONFIRMED",
-    verdictText: "Reviews went live on the morning of November 18, the day before launch, and pushed GTA 6 to a 99 on Metacritic.",
+    verdictText: "Reviews went live on November 18 and pushed GTA 6 to a 99 on Metacritic. On December 10 it won Game of the Year at The Game Awards.",
     sources: [
       { label: "CP24: The reviews are in", url: "https://www.cp24.com/news/entertainment/2026/11/19/was-grand-theft-auto-vi-worth-the-13-year-wait-the-reviews-are-in/" },
       { label: "Digital Trends: GTA 6 opens to roaring critical acclaim", url: "https://digitaltrends.com/gaming/gta-6-opens-to-roaring-critical-acclaim-matching-zeldas-historic-score" },
       { label: "Insider Gaming: GTA 6 review embargo", url: "https://insider-gaming.com/grand-theft-auto-6-review-embargo/" },
     ],
-    updated: P,
+    updated: R,
   },
   {
     slug: "pre-orders-made-1-billion",
@@ -664,12 +664,12 @@ export const CLAIMS: Claim[] = [
     short: "GTA 6 made $1 billion from pre-orders",
     category: "Release",
     verdict: "CONFIRMED",
-    verdictText: "Easily. Take-Two says GTA 6 sold 32.5 million copies before launch and $3.79 billion in retail sales on day one, the biggest entertainment launch ever.",
+    verdictText: "Easily. Take-Two says GTA 6 sold 32.5 million copies before launch and $3.79 billion on day one. Analysts estimate around 45 million copies by the end of launch weekend.",
     sources: [
       { label: "Take-Two: GTA VI shatters entertainment box office records", url: "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records" },
-      { label: "ABC News: GTA 6 breaks first-day sales records", url: "https://abcnews.com/GMA/Culture/grand-theft-auto-vi-breaks-1st-day-sales-record/story?id=138328412" },
+      { label: "Kotaku: GTA 6 estimated at nearly 45 million copies over launch weekend", url: "https://kotaku.com/gta-6-sold-32-5-million-copies-in-pre-release-as-take-two-crowns-it-the-biggest-entertainment-launch-in-history-2000758965" },
     ],
-    updated: P,
+    updated: R,
   },
   {
     slug: "manni-perez-plays-lucia",
@@ -677,12 +677,12 @@ export const CLAIMS: Claim[] = [
     short: "Manni L. Perez plays Lucia",
     category: "Gameplay",
     verdict: "CONFIRMED",
-    verdictText: "The game's credits name Manni L. Perez as Lucia Caminos. Jason Duval is played by Dylan Rourke.",
+    verdictText: "The game's credits name Manni L. Perez as Lucia Caminos, and she won Best Performance for the role at The Game Awards 2026. Jason is played by Dylan Rourke.",
     sources: [
+      { label: "Variety: The Game Awards 2026 winners", url: "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/" },
       { label: "Screen Rant: GTA 6 full cast and voice list", url: "https://screenrant.com/gta-6-cast-voice-actors/" },
-      { label: "Nacionale: Credits name Dylan Rourke and Manni L. Perez", url: "https://www.nacionale.com/en/articles/gta-6-voice-actors-who-plays-lucia-jason-manni-l-perez-dylan-rourke-stephen-root" },
     ],
-    updated: P,
+    updated: R,
     trending: true,
   },
 
@@ -919,12 +919,12 @@ export const CLAIMS: Claim[] = [
     short: "GTA 6 crashes are wiping saves",
     category: "Release",
     verdict: "CONFIRMED",
-    verdictText: "Partly. A launch bug broke autosaves, so crashes could cost hours of progress. Update 1.002.002 on November 23 fixed autosaves and several crashes. Lost progress can't be recovered.",
+    verdictText: "Partly. A launch bug broke autosaves, so crashes could cost hours of progress. Rockstar patched it on November 23 and improved it again on December 8, but manual saves are still the safe bet.",
     sources: [
+      { label: "Gfinity: Update 1.003.001 brings mission and autosave fixes", url: "https://www.gfinityesports.com/article/gta-6-title-update-1003001-provides-crucial-mission-and-autosave-fixes" },
       { label: "Android Headlines: Update fixes autosave and crashing", url: "https://www.androidheadlines.com/2026/11/gta-6-update-brings-in-fixes-for-autosave-crashing-and-more.html" },
-      { label: "Push Square: GTA 6 patch notes", url: "https://www.pushsquare.com/guides/gta-6-patch-notes" },
     ],
-    updated: Q,
+    updated: R,
     trending: true,
   },
   {
@@ -984,6 +984,92 @@ export const CLAIMS: Claim[] = [
       { label: "Rankedboost: GTA 6 radio stations", url: "https://rankedboost.com/gta/radio-stations/" },
     ],
     updated: Q,
+  },
+  {
+    slug: "gta-6-won-game-of-the-year",
+    claim: "GTA 6 won Game of the Year at The Game Awards.",
+    short: "GTA 6 won Game of the Year",
+    category: "Release",
+    verdict: "CONFIRMED",
+    verdictText:
+      "It won Game of the Year and seven more awards at The Game Awards on December 10, including Best Performance for Manni L. Perez. That's a record 10 career Game Awards.",
+    sources: [
+      { label: "Variety: GTA 6 wins Game of the Year, breaks Game Awards record", url: "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/" },
+      { label: "VGC: Complete list of winners", url: "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/" },
+    ],
+    updated: R,
+    trending: true,
+  },
+  {
+    slug: "pc-revealed-at-the-game-awards",
+    claim: "Rockstar revealed GTA 6 for PC at The Game Awards.",
+    short: "GTA 6 PC was revealed at The Game Awards",
+    category: "Release",
+    verdict: "BUSTED",
+    verdictText:
+      "No PC announcement came at the December 10 show. The rumor grew from Rockstar test listings on SteamDB that turned out to be for GTA 5.",
+    sources: [
+      { label: "Dexerto: PC reveal rumor falls apart after SteamDB listings point to GTA 5", url: "https://dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338" },
+      { label: "Variety: The Game Awards 2026 winners", url: "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/" },
+    ],
+    updated: R,
+    trending: true,
+  },
+  {
+    slug: "gta-6-online-december-3",
+    claim: "GTA 6 Online launches on December 3.",
+    short: "GTA 6 Online launches December 3",
+    category: "Release",
+    verdict: "BUSTED",
+    verdictText:
+      "December 3 came and went with no online mode. The date was a fan rumor based on GTA 5's gap before GTA Online. What Rockstar posted that day was a holiday event for the old GTA Online.",
+    sources: [
+      { label: "Vice: How long will GTA 6 Online take to come out?", url: "https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/" },
+      { label: "Space4Games: How December 3 became the rumored date", url: "https://space4games.com/en/games-en/gta-6-online-release-what-we-know/" },
+    ],
+    updated: R,
+  },
+  {
+    slug: "no-shooting-in-gay-nightclubs",
+    claim: "GTA 6 stops you from shooting inside gay nightclubs.",
+    short: "You can't shoot inside gay nightclubs",
+    category: "Gameplay",
+    verdict: "BUSTED",
+    verdictText:
+      "Misleading. Guns are blocked inside all of GTA 6's clubs, as they were in GTA 5, and none of them is presented as a gay club.",
+    sources: [
+      { label: "PC Gamer: Fact check on nightclubs and planes", url: "https://www.pcgamer.com/games/grand-theft-auto/fact-check-does-gta-6-stop-players-from-shooting-inside-gay-nightclubs-and-crashing-planes-into-buildings/" },
+    ],
+    updated: R,
+  },
+  {
+    slug: "planes-bounce-off-buildings",
+    claim: "Planes bounce off buildings in GTA 6.",
+    short: "Planes bounce off buildings",
+    category: "Gameplay",
+    verdict: "BUSTED",
+    verdictText:
+      "Only if you've turned on a setting that reduces vehicle damage. With default settings, planes crash into buildings like any other vehicle.",
+    sources: [
+      { label: "PC Gamer: Fact check on nightclubs and planes", url: "https://www.pcgamer.com/games/grand-theft-auto/fact-check-does-gta-6-stop-players-from-shooting-inside-gay-nightclubs-and-crashing-planes-into-buildings/" },
+    ],
+    updated: R,
+  },
+  {
+    slug: "ufo-in-gta-6",
+    claim: "There's a UFO in GTA 6.",
+    short: "There's a UFO in GTA 6",
+    category: "Easter eggs",
+    verdict: "CONFIRMED",
+    verdictText:
+      "A UFO abducts people on a dirt road east of Port Gellhorn late at night. Seeing it unlocks the trophy The Truth Is Out There.",
+    sources: [
+      { label: "Insider Gaming: Where to find the UFO in GTA 6", url: "https://insider-gaming.com/where-to-find-ufo-in-gta-6-explained/" },
+      { label: "Gfinity: How to find the UFO", url: "https://www.gfinityesports.com/article/gta-6-how-to-find-the-ufo-mission-and-location" },
+      { label: "Beebom: The Truth Is Out There trophy guide", url: "https://beebom.com/gta-6-ufo-location-trophy-guide/" },
+    ],
+    updated: R,
+    trending: true,
   },
 ];
 
